@@ -9,7 +9,7 @@ class BillingService:
             raise ValueError("discount_percent cannot be negative")
         if discount_percent > 100:
             raise ValueError("discount_percent cannot exceed 100")
-        return round(subtotal * (1 - discount_percent), 2)
+        return round(subtotal * (1 - discount_percent / 100), 2)
 
     def compute_tax(self, order: Order, discounted_subtotal: float) -> float:
         if order.tax_rate < 0:

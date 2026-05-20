@@ -1,0 +1,54 @@
+# Pair both agents against the same repo + issue_number.
+# issue_file is for humans creating GitHub issues; tests are the ground-truth oracle.
+
+repo: emirrkls/MaestroComparisonTests
+python_test_command: python -m unittest
+
+scenarios:
+  - id: TC-01
+    issue_number: 1
+    issue_file: issues/01-coupon-percent-total.md
+    category: business_logic
+    test_module: tests.test_billing.TestCouponPercent
+
+  - id: TC-02
+    issue_number: 2
+    issue_file: issues/02-tax-after-discount.md
+    category: business_logic
+    test_module: tests.test_billing.TestTaxBase
+
+  - id: TC-03
+    issue_number: 3
+    issue_file: issues/03-free-shipping-threshold.md
+    category: business_logic
+    test_module: tests.test_shipping.TestFreeShippingThreshold
+
+  - id: TC-04
+    issue_number: 4
+    issue_file: issues/04-cancel-reservation-stock.md
+    category: business_logic
+    test_module: tests.test_inventory.TestCancelReleasesStock
+
+  - id: TC-05
+    issue_number: 5
+    issue_file: issues/05-loyalty-double-points.md
+    category: business_logic
+    test_module: tests.test_loyalty.TestRepeatCheckoutPoints
+
+  - id: TC-06
+    issue_number: 6
+    issue_file: issues/06-bundle-pricing.md
+    category: business_logic
+    test_module: tests.test_catalog.TestBundlePricing
+
+  - id: TC-07
+    issue_number: 7
+    issue_file: issues/07-reserve-second-line.md
+    category: runtime_error
+    test_module: tests.test_inventory.TestReserveSameSkuTwice
+
+  - id: TC-08
+    issue_number: 8
+    issue_file: issues/08-split-line-pennies.md
+    category: business_logic
+    test_module: tests.test_orders.TestLineAllocationRounding

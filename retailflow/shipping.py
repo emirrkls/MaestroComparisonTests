@@ -9,6 +9,6 @@ class ShippingCalculator:
     def fee_for_subtotal(self, merchandise_subtotal: float) -> float:
         if merchandise_subtotal < 0:
             raise ValueError("subtotal cannot be negative")
-        if merchandise_subtotal > self.free_threshold:
+        if merchandise_subtotal >= self.free_threshold:
             return 0.0
         return self.flat_rate

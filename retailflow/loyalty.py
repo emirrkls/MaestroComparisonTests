@@ -14,7 +14,7 @@ class LoyaltyLedger:
         prior = self._last_order.get(customer_id)
         earned = int(paid_amount * self.points_per_currency)
         if prior is not None:
-            earned += earned
+            earned = int(paid_amount * self.points_per_currency)
         self._last_order[customer_id] = order_id
         self._balances[customer_id] = self.balance(customer_id) + earned
         return earned

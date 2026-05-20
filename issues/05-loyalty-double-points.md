@@ -13,6 +13,3 @@ Balance should be **80** points total.
 
 ## Actual behavior
 Balance exceeds **80** on the second order.
-
-## Environment
-- Module: loyalty ledger

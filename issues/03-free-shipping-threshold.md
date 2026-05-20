@@ -12,6 +12,3 @@ Shipping fee should be **$0**.
 
 ## Actual behavior
 Standard flat shipping fee is still charged.
-
-## Environment
-- Module: shipping calculator

@@ -13,6 +13,3 @@ Bundle total shown to customer is **$42**.
 
 ## Actual behavior
 Bundle total reflects **$50** (sum of parts).
-
-## Environment
-- Module: product catalog

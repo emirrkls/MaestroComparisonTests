@@ -13,6 +13,3 @@ Shares sum to exactly **$10.00** across three lines.
 
 ## Actual behavior
 Sum of shares is less than **$10.00** (lost fractional cents).
-
-## Environment
-- Module: order allocation

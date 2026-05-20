@@ -13,7 +13,3 @@ The discounted subtotal should be **$180** (10% removed from $200).
 
 ## Actual behavior
 The discounted amount is far lower than expected, as if the full coupon value were subtracted as a flat multiplier rather than a percentage.
-
-## Environment
-- Module: checkout billing
-- API: `BillingService.apply_discount`

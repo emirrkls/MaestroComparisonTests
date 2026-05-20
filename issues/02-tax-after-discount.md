@@ -13,6 +13,3 @@ Tax should be **20% of $90** → **$18** after discount is applied.
 
 ## Actual behavior
 Tax matches **20% of $100** → **$20**.
-
-## Environment
-- Module: billing / tax computation

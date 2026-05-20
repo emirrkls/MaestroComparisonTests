@@ -90,16 +90,11 @@ def main() -> int:
         if title in have:
             skipped.append(title)
             continue
-        footer = (
-            "\n\n---\n"
-            f"_Benchmark scenario `{path.stem}` — verification: "
-            f"`python -m unittest` (see repo `tests/`)._"
-        )
         result = api_request(
             "POST",
             API,
             token,
-            {"title": title, "body": body + footer, "labels": labels},
+            {"title": title, "body": body, "labels": labels},
         )
         created.append(f"#{result['number']}: {result['title']} -> {result['html_url']}")
         have.add(title)

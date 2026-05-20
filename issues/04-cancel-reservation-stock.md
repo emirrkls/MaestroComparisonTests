@@ -14,6 +14,3 @@ Available quantity returns to **5**.
 
 ## Actual behavior
 Available quantity remains **3** as if the hold were still active.
-
-## Environment
-- Module: inventory reservations

@@ -13,6 +13,3 @@ Second reservation completes; **5** units remain available; two distinct reserva
 
 ## Actual behavior
 Second request raises an exception (server error) instead of completing.
-
-## Environment
-- Module: inventory reservation service

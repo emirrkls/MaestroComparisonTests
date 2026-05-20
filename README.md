@@ -8,7 +8,7 @@ Self-contained Python benchmark for comparing **GitMaestro** (multi-agent) and *
 |------|------|
 | `retailflow/` | Application modules (catalog, inventory, orders, billing, shipping, loyalty) |
 | `tests/` | Unittest oracle — expected behavior |
-| `issues/` | GitHub issue bodies (symptom-only); one file per scenario |
+| `issues/` | GitHub issue bodies (symptom-only, no module/API hints); one file per scenario |
 | `comparison_manifest.yaml` | Issue ↔ test mapping for batch runs |
 | `scripts/run_all_tests.py` | Local sanity check (pass/fail counts) |
 
